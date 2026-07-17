@@ -23,8 +23,8 @@ Each servo has 3 wires:
 | Servo Wire       | Connect To |
 |------------------|------------|
 | Red              | 5V         |
-| Brown/Black      | GND        |
-| Orange/Yellow    | Signal Pin |
+| Black            | GND        |
+| Green            | Signal Pin |
 
 ### Signal Pins Used
 - Servo 1 → Pin **3**
