@@ -35,7 +35,20 @@ Each servo has 3 wires:
 Make sure all grounds (Arduino GND + servo power GND) are connected together.
 
 ---
+## 📷 Circuit Setup (Real Hardware)
 
+Below is the actual Arduino + 4‑servo setup used in this project:
+
+<img width="781" height="849" alt="circuit_setup" src="https://github.com/user-attachments/assets/7c6adb95-57b5-4c3b-92cd-d34ef1d235ac" />
+
+
+## 🧩 Tinkercad Schematic Diagram
+
+This schematic shows how all four servos are connected to the Arduino Uno:
+
+<img width="1278" height="990" alt="tinkercad_schematic" src="https://github.com/user-attachments/assets/6ba142c7-de23-4427-9532-743d5e1f83a9" />
+
+---
 ## 🧠 Code Behavior
 1. All four servos sweep from 0° → 180° → 0°.
 2. The sweep continues for exactly **2 seconds**.
